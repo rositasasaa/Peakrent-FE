@@ -95,3 +95,19 @@ Route::get('/lupa-password', function () {
 Route::get('/reset-password', function () {
     return view('resetpw');
 })->name('reset.password');
+
+Route::get('/admin/login', function () {
+    return view('admin.loginadmin');
+});
+
+Route::get('/admin/dashboard', function () {
+    return view('admin.dashboard');
+});
+
+Route::get('/admin/produk', function () {
+    return view('admin.produk');
+});
+
+Route::get('/admin/produk/tambah', function () {
+    return view('admin.tambahproduk');
+});

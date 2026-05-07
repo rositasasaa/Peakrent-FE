@@ -297,6 +297,16 @@ function prosesBayar() {
         alert("QR berhasil disimpan");
     };
 }
+
+// Fungsi untuk mengubah status menjadi "Sudah Dikonfirmasi"
+function updateStatusKonfirmasi() {
+    // Mengubah status di frontend
+    document.getElementById("statusText").innerText = "Sudah Dikonfirmasi";
+    document.getElementById("statusText").classList.remove("text-red-600");
+    document.getElementById("statusText").classList.add("text-green-600");
+}
+
+// Fungsi ini dapat dipanggil setelah admin mengklik tombol konfirmasi
 </script>
 
 </body>

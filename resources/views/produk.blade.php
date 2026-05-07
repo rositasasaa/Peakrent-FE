@@ -121,7 +121,7 @@
 
         data-nama="Tenda Dome 4P"
         data-harga="Rp 50.000"
-        data-img="https://areioutdoorgear.co.id/wp-content/uploads/2025/07/areioutdoorgear_20250709_686dd89d2ff39.webp"
+        data-img="https://img.lazcdn.com/g/p/d88566bf3c14379d779b6e3f8a3ea58d.png_720x720q80.png"
         data-desc="Tenda dome kapasitas 4 orang dari Eiger yang dirancang praktis dan ringan untuk kegiatan camping maupun pendakian. Dilengkapi material waterproof dengan lapisan double layer untuk perlindungan optimal dari hujan dan angin. Ventilasi udara yang baik menjaga kenyamanan di dalam tenda agar tidak lembap. Cocok digunakan untuk solo trip hingga kelompok kecil yang mengutamakan efisiensi dan kenyamanan."
         data-brand="Eiger"
         data-berat="3.5 kg"
@@ -132,7 +132,7 @@
         hover:shadow-xl hover:-translate-y-1 
         transition duration-300">
 
-        <img src="https://areioutdoorgear.co.id/wp-content/uploads/2025/07/areioutdoorgear_20250709_686dd89d2ff39.webp"
+        <img src="https://img.lazcdn.com/g/p/d88566bf3c14379d779b6e3f8a3ea58d.png_720x720q80.png"
             class="w-full h-56 object-cover">
 
         <div class="p-4">

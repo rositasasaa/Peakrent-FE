@@ -1,89 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<meta charset="UTF-8">
-<title>Panduan Sewa - PeakRent</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Pesanan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-[#f4f4ef] font-[Poppins]">
+<body class="bg-[#f4f4ef]">
 
-<!-- NAVBAR -->
-@include('partials.navbar')
+    <!-- NAVBAR -->
+    @include('partials.navbar')
 
+    <!-- MAIN CONTENT -->
+    <div class="px-10 py-8">
 
-<!-- CONTENT KOSONG -->
-<div class="flex flex-col items-center justify-center text-center py-20">
+        <!-- TITLE -->
+        <h1 class="text-4xl font-bold text-gray-800 mb-6">Riwayat Pesanan</h1>
 
-    <!-- CARD IMAGE -->
-    <div class="bg-white p-10 rounded-3xl shadow-md mb-8 flex items-center justify-center">
-    <svg xmlns="http://www.w3.org/2000/svg" 
-    class="w-32 h-32 text-gray-400" 
-    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <!-- PESANAN 1 LIST -->
+        <div class="space-y-6">
+            <div class="flex justify-between p-4 bg-[#F3F4ED] rounded-lg shadow-md mb-4">
+                <!-- Info Pesanan -->
+                <div class="flex-1 flex items-center">
+                    <!-- Gambar -->
+                    <img src="https://img.lazcdn.com/g/p/d88566bf3c14379d779b6e3f8a3ea58d.png_720x720q80.png" alt="Gambar Produk" class="w-20 h-20 object-cover rounded mr-4">
+                    <div>
+                        <div class="flex items-center mb-2">
+                            <!-- Kode Pesanan -->
+                            <span class="font-bold text-lg text-gray-800 mr-3">#PR-001</span>
+                            <!-- Status -->
+                            <span class="bg-orange-200 text-orange-600 text-xs font-semibold py-1 px-3 rounded-full">BELUM DIBAYAR</span>
+                        </div>
+                        <!-- Nama Produk dan Tanggal -->
+                        <p class="text-sm font-medium text-gray-600">Tenda Dome 4P + 1 barang lainnya</p>
+                        <p class="text-xs text-gray-500">Transaksi dilakukan pada 11 Mar 2026</p>
+                    </div>
+                </div>
 
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-    d="M20 13V7a2 2 0 00-1-1.732l-6-3.5a2 2 0 00-2 0l-6 3.5A2 2 0 004 7v6a2 2 0 001 1.732l6 3.5a2 2 0 002 0l6-3.5A2 2 0 0020 13z"/>
-
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-    d="M4 7l8 5 8-5"/>
-
-    </svg>
-</div>
-
-    <!-- TEXT -->
-    <h2 class="text-3xl font-bold text-gray-800 mb-3">
-        Yah, pesananmu masih kosong nih
-    </h2>
-
-    <p class="text-gray-500 max-w-md mb-6">
-        Sepertinya kamu belum melakukan penyewaan alat.
-        Ayo mulai petualangan pertamamu bersama PeakRent!
-    </p>
-
-    <!-- BUTTON -->
-    <a href="/produk"
-    class="bg-green-800 hover:bg-green-900 text-white px-6 py-3 rounded-lg">
-        Lihat Produk
-    </a>
-
-</div>
-
-<!-- FOOTER -->
-<footer class="bg-green-900 text-gray-200 px-10 pt-12 pb-6">
-
-    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
-
-        <div>
-            <h3 class="text-white font-bold mb-3">PeakRent</h3>
-            <p class="text-sm text-gray-300 leading-relaxed max-w-xs">
-                Dengan perlengkapan terbaik dan layanan terpercaya, PeakRent menjadi pilihan tepat bagi para pendaki yang mengutamakan kenyamanan dan keamanan.
-            </p>
-        </div>
-
-        <div>
-            <h3 class="text-white font-semibold mb-3">KATEGORI</h3>
-            <ul class="space-y-2 text-sm text-gray-300">
-                <li>Tenda & Camping</li>
-                <li>Tas & Carrier</li>
-                <li>Pakaian Gunung</li>
-                <li>Aksesoris & Gear</li>
-            </ul>
-        </div>
-
-        <div>
-            <h3 class="text-white font-semibold mb-3">KONTAK</h3>
-            <div class="space-y-3 text-sm text-gray-300">
-                <span>halo@peakrent.com</span><br>
-                <span>+62 21 5550 1234</span>
+                <!-- Info Pembayaran -->
+                <div class="flex items-center flex-col justify-between">
+                    <!-- Label Total Pembayaran -->
+                    <p class="text-sm text-gray-600">Total Pembayaran</p>
+                    <!-- Total Pembayaran -->
+                    <p class="text-lg font-semibold text-red-600">Rp 810.000</p>
+                    <!-- Tombol Bayar -->
+                    <button class="mt-2 bg-red-600 text-white text-sm font-semibold py-2 px-4 rounded-lg hover:bg-red-700 focus:outline-none">
+                        Bayar
+                    </button>
+                </div>
             </div>
+
+            <!-- PESANAN 2 LIST -->
+            <div class="flex justify-between p-4 bg-[#F3F4ED] rounded-lg shadow-md mb-4">
+                <!-- Info Pesanan -->
+                <div class="flex-1 flex items-center">
+                    <!-- Gambar -->
+                    <img src="https://areioutdoorgear.co.id/wp-content/uploads/2025/08/WhatsApp-Image-2025-06-19-at-11.16.56-2.jpeg" alt="Gambar Produk" class="w-20 h-20 object-cover rounded mr-4">
+                    <div>
+                        <div class="flex items-center mb-2">
+                            <!-- Kode Pesanan -->
+                            <span class="font-bold text-lg text-gray-800 mr-3">#PR-002</span>
+                            <!-- Status -->
+                            <span class="bg-blue-100 text-blue-700 text-xs font-semibold py-1 px-3 rounded-full">MENUNGGU KONFIRMASI ADMIN</span>
+                        </div>
+                        <!-- Nama Produk dan Tanggal -->
+                        <p class="text-sm font-medium text-gray-600">Carrier 60L Pro-Series + 3 barang lainnya</p>
+                        <p class="text-xs text-gray-500">Transaksi dilakukan pada 30 Mar 2026</p>
+                    </div>
+                </div>
+
+                <!-- Info Pembayaran -->
+                <div class="flex items-center flex-col space-y-3">
+                    <!-- Label Total Pembayaran -->
+                    <p class="text-sm text-gray-600">Total Pembayaran</p>
+                    <!-- Total Pembayaran -->
+                    <p class="text-lg font-semibold text-red-600">Rp 1.510.000</p>
+                </div>
+            </div>
+
         </div>
 
     </div>
 
-</footer>
-
+    <!-- FOOTER -->
+    @include('partials.footer')
 
 </body>
 </html>

@@ -112,25 +112,17 @@
 
         <hr class="mb-2">
 
-        <!-- RIWAYAT -->
         <a href="/pesanan"
-            class="flex items-center gap-2 text-sm text-gray-700 py-2 mb-3">
-            ↺ Riwayat Pesanan
-        </a>
+            class="flex items-center gap-2 text-sm text-gray-700 py-2 mb-3">↺ Riwayat Pesanan</a>
 
-        <!-- LOGOUT -->
-        <form method="POST" action="/logout">
-            @csrf
-            <button class="w-full bg-green-800 hover:bg-green-900 text-white py-2 rounded-lg text-sm font-medium">
-                Keluar
-            </button>
-        </form>
-
+        <!-- LOGOUT BUTTON -->
+        <button onclick="tampilkanModal()" class="w-full bg-green-800 hover:bg-green-900 text-white py-2 rounded-lg text-sm font-medium">
+            Keluar
+        </button>
     </div>
 </div>
 @endauth
 
-<!-- KALO BELUM LOGIN -->
 @guest
 <div onclick="window.location.href='/login'">
     <svg xmlns="http://www.w3.org/2000/svg"
@@ -147,25 +139,63 @@
 </div>
 @endguest
     </div>
+
+    <!-- KONFIRMASI KELUAR AKUN MODAL -->
+    <div id="modalKeluar" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+        <div class="bg-white p-6 rounded-xl text-center w-[400px]">
+             <div class="text-green-700 text-4xl mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-green-700 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 4h14m-6 0a2 2 0 11-4 0m4 0a2 2 0 104 0"/>
+            </svg>
+        </div>
+            <div class="text-green-700 text-4xl mb-4"><i class="fas fa-sign-out-alt"></i></div>
+            <h2 class="font-semibold text-lg mb-2">Keluar Akun?</h2>
+            <p class="text-sm text-gray-500 mb-4">Kamu yakin ingin keluar dari akun ini? <br>Perubahan yang belum disimpan mungkin akan hilang.</p>
+            <button id="btnKeluar" onclick="keluarAkun()" class="bg-green-800 text-white text-sm py-2 px-4 rounded w-full mb-2">Ya, Keluar</button>
+            <button onclick="tutupModal()" class="text-sm text-gray-500">Batal</button>
+        </div>
+    </div>
+
+    </div> <!-- penutup modal -->
+
+    <form id="logoutForm" method="POST" action="/logout" class="hidden">
+        @csrf
+    </form>
 </nav>
 
 @once
 <script>
-function toggleProfileMenu(event) {
-    event.stopPropagation();
-
-    const menu = document.getElementById("profileMenu");
-    if (menu) {
-        menu.classList.toggle("hidden");
+    function toggleProfileMenu(event) {
+        event.stopPropagation();
+        const menu = document.getElementById("profileMenu");
+        if (menu) {
+            menu.classList.toggle("hidden");
+        }
     }
+
+    document.addEventListener("click", function(e) {
+        const menu = document.getElementById("profileMenu");
+
+        if (menu && !menu.contains(e.target)) {
+            menu.classList.add("hidden");
+        }
+    });
+
+    // Fungsi untuk menampilkan modal keluar akun
+    function tampilkanModal() {
+        document.getElementById("modalKeluar").classList.remove("hidden");
+        document.getElementById("modalKeluar").classList.add("flex");
+    }
+
+    // Fungsi untuk menutup modal keluar akun
+    function tutupModal() {
+        document.getElementById("modalKeluar").classList.add("hidden");
+    }
+
+    function keluarAkun() {
+    document.getElementById("logoutForm").submit();
 }
 
-document.addEventListener("click", function(e) {
-    const menu = document.getElementById("profileMenu");
 
-    if (menu && !menu.contains(e.target)) {
-        menu.classList.add("hidden");
-    }
-});
 </script>
 @endonce
